@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Bali Getaway",
+    "location": "Indonesia",
+    "startDate": "2025-09-05",
+    "endDate": "2025-09-12",
+    "price": 899,
+    "capacity": 20,
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=ef3a7b0ccf2a5b3f5b9a4c4d45f1a9d5",
+    "description": "Relax on pristine beaches, explore temples, and enjoy local cuisine."
+  },
+  {
+    "id": 2,
+    "name": "Swiss Alps Adventure",
+    "location": "Switzerland",
+    "startDate": "2025-10-10",
+    "endDate": "2025-10-18",
+    "price": 1499,
+    "capacity": 12,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=3a6b2e8b1a4e6f6b6d3a2f6f6a7b1c7d",
+    "description": "Hiking, scenic trains, and cozy chalets across the Alps."
+  },
+  {
+    "id": 3,
+    "name": "Tokyo Discovery",
+    "location": "Japan",
+    "startDate": "2025-11-02",
+    "endDate": "2025-11-09",
+    "price": 1299,
+    "capacity": 18,
+    "image": "https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=bd7b1c6c8b2f3e6e9f4a4d6b6c7f8e9f",
+    "description": "From neon streets to serene shrines\u2014experience modern and traditional Japan."
+  }
+]

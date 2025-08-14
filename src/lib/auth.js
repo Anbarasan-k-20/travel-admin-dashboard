@@ -1,0 +1,1 @@
+export const KEY='session'; export function getSession(){try{const r=localStorage.getItem(KEY); return r?JSON.parse(r):null}catch{return null}} export function setSession(s){localStorage.setItem(KEY, JSON.stringify(s))} export function clearSession(){localStorage.removeItem(KEY)} export function isAuthed(){return !!getSession()}
